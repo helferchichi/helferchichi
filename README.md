@@ -1,6 +1,5 @@
 # Hafedh El Ferchichi
 
-**Quantitative research · Statistical learning · Optimization**
 
 I study how to make sequential decisions from noisy feedback under constraints. I completed a PhD in applied mathematics and machine learning at ENSAE Paris, Institut Polytechnique de Paris (2025), and trained in the MVA program at ENS Paris-Saclay.
 
